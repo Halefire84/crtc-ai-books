@@ -1,0 +1,19 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+.kotlin/
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
